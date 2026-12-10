@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+*.pt
+dataset_v2_split*.zip
+
+# Original and generated image copies stay local; the notebook regenerates them.
+data/original/*
+!data/original/.gitkeep
+data/blur/*
+!data/blur/.gitkeep
+data/lowlight/*
+!data/lowlight/.gitkeep
+data/restored/*
+!data/restored/.gitkeep
+
+# Keep generated tables local until reviewed; figures can be committed selectively.
+results/*.csv
